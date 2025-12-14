@@ -12,7 +12,7 @@ El sistema debe:
 
 ---
 
-## 2. Requisitos (funcionales)
+## Requisitos funcionales
 
 ### Gestión de Tickets de Estacionamiento
 
@@ -88,9 +88,3 @@ Cuando se registra la "salida" de un vehículo, el sistema debe calcular el valo
 5. Mostrar detalle de un ticket  
 6. Mostrar total recaudado del día  
 7. Salir  
-
----
-
-## 6. Dudas y preguntas
-
-Cualquier duda o descubrimiento, publícalo en el **foro de la semana**, para que las respuestas queden visibles para todo el curso.
